@@ -476,7 +476,35 @@
       "height": 450,
       "sha256": "e1a25c7ecd63dc9ee79e235f5ecbfb507e99b37a6a32198567006fd396113879",
       "importedAt": "2026-12-02T06:52:20.769720+00:00"
+    },
+    "975": {
+      "path": "public/covers/975.jpg",
+      "postUrl": "https://t.me/LionStudio3DFilm/975",
+      "status": "approved",
+      "source": "telegram-post-photo",
+      "rightsHolder": "Владелец канала @LionStudio3DFilm; разрешение передано пользователем",
+      "permissionReference": "owner-permission-confirmed-2026-10-26",
+      "scope": "Сайт и Telegram Mini App",
+      "attribution": "Обложка из @LionStudio3DFilm · с разрешения владельца канала.",
+      "width": 800,
+      "height": 449,
+      "sha256": "40827ba069f771876e8769152790fab4d5fb61bca4076045f8229597d772979a",
+      "importedAt": "2026-12-03T11:28:59.318208+00:00"
+    },
+    "977": {
+      "path": "public/covers/977.jpg",
+      "postUrl": "https://t.me/LionStudio3DFilm/977",
+      "status": "approved",
+      "source": "telegram-post-photo",
+      "rightsHolder": "Владелец канала @LionStudio3DFilm; разрешение передано пользователем",
+      "permissionReference": "owner-permission-confirmed-2026-10-26",
+      "scope": "Сайт и Telegram Mini App",
+      "attribution": "Обложка из @LionStudio3DFilm · с разрешения владельца канала.",
+      "width": 800,
+      "height": 450,
+      "sha256": "c916c37947a20913160437cca070fa19262066355852c7503958851f764c850c",
+      "importedAt": "2026-12-03T11:29:01.082534+00:00"
     }
   },
-  "checkedAt": "2026-12-02T06:52:21.828050+00:00"
+  "checkedAt": "2026-12-03T11:29:02.124050+00:00"
 }
