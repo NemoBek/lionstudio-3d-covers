@@ -532,7 +532,21 @@
       "height": 450,
       "sha256": "b44ddcd9ed6f492ae9a3d11625058714fbd78e1a59060e06859361c3450345ba",
       "importedAt": "2026-12-04T17:55:16.386500+00:00"
+    },
+    "987": {
+      "path": "public/covers/987.jpg",
+      "postUrl": "https://t.me/LionStudio3DFilm/987",
+      "status": "approved",
+      "source": "telegram-post-photo",
+      "rightsHolder": "Владелец канала @LionStudio3DFilm; разрешение передано пользователем",
+      "permissionReference": "owner-permission-confirmed-2026-10-26",
+      "scope": "Сайт и Telegram Mini App",
+      "attribution": "Обложка из @LionStudio3DFilm · с разрешения владельца канала.",
+      "width": 800,
+      "height": 450,
+      "sha256": "4c654e5edda6e2164a3735c76a9b93dc29729c7876a7ac6b4927d5b170c9e465",
+      "importedAt": "2026-12-05T11:51:42.107869+00:00"
     }
   },
-  "checkedAt": "2026-12-05T02:53:43.494152+00:00"
+  "checkedAt": "2026-12-05T11:51:43.294727+00:00"
 }
