@@ -1,7 +1,8 @@
 {
-  "checkedAt": "2026-12-08T04:20:40.448157+00:00",
-  "selectedCount": 342,
+  "checkedAt": "2026-12-08T21:20:10.386176+00:00",
+  "selectedCount": 344,
   "counts": {
+    "imported": 2,
     "kept": 342
   },
   "pending": []
