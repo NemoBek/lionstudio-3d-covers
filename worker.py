@@ -1,4 +1,4 @@
-"""Publish only new, owner-authorized Telegram photos; no private source files."""
+"""Publish owner-authorized post photos and film details from exact catalog posts."""
 import hashlib
 import json
 import sys
@@ -16,6 +16,7 @@ def main():
     manifest_path=HERE/'manifest.json'
     manifest=json.loads(manifest_path.read_text(encoding='utf-8')) if manifest_path.exists() else {'version':1,'entries':{}}
     entries=manifest['entries']
+    details = manifest.get('details', {})
     registry=json.loads((SOURCE/'covers.json').read_text(encoding='utf-8'))
     # Seed previously checked downloads, so a delayed GitVerse publication never
     # causes the same Telegram photo to be downloaded again.
@@ -34,7 +35,7 @@ def main():
     writes[SOURCE/'covers.json']=json.dumps(registry,ensure_ascii=False,indent=2)+'\n'
     writes[SOURCE/'covers.js']='window.LION_COVERS = '+json.dumps(registry,ensure_ascii=False)+';\n'
     write_bundle(writes)
-    report=run(root=SOURCE,all_posts=True,max_downloads=20,report_dir='reports',
+    report=run(root=SOURCE,all_posts=True,max_downloads=20,report_dir='reports',details_cache=details,
                permission='Channel owner permission confirmed by user 2026-10-26; automatic import authorized 2026-10-31')
     updated=json.loads((SOURCE/'covers.json').read_text(encoding='utf-8'))
     writes={}
@@ -48,7 +49,8 @@ def main():
     summary={key:report[key] for key in ('checkedAt','selectedCount','counts')}
     summary['pending']=[{key:row.get(key) for key in ('messageId','title','stage','detail')}
                         for row in report['entries'] if row['status'] not in ('kept','imported')]
-    manifest.update(version=1,checkedAt=report['checkedAt'],entries=entries)
+    summary['postsWithDetails'] = sum(bool(entry.get('details')) for entry in details.values())
+    manifest.update(version=1,checkedAt=report['checkedAt'],entries=entries,details=details)
     writes[manifest_path]=json.dumps(manifest,ensure_ascii=False,indent=2)+'\n'
     writes[HERE/'status.json']=json.dumps(summary,ensure_ascii=False,indent=2)+'\n'
     write_bundle(writes)
