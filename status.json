@@ -1,9 +1,10 @@
 {
-  "checkedAt": "2026-12-27T00:42:28.547519+00:00",
-  "selectedCount": 365,
+  "checkedAt": "2026-12-27T10:11:50.720250+00:00",
+  "selectedCount": 366,
   "counts": {
+    "imported": 1,
     "kept": 365
   },
   "pending": [],
-  "postsWithDetails": 367
+  "postsWithDetails": 368
 }
